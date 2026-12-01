@@ -1,0 +1,5 @@
+Features,Model,Mean training F1,Mean validation F1,Validation F1 SD,Best parameters
+All features,Logistic Regression,0.9141786577496539,0.900495830901807,0.003220622148029376,{'model__C': 10}
+All features,Random Forest,0.9989584602735071,0.9266008995611937,0.009561581411768268,"{'max_depth': None, 'min_samples_leaf': 1}"
+Without george and 650,Logistic Regression,0.8989919990193268,0.8860939952126436,0.010923346605780922,{'model__C': 10}
+Without george and 650,Random Forest,0.9985237823786679,0.920686472343319,0.005581479868046531,"{'max_depth': None, 'min_samples_leaf': 1}"
